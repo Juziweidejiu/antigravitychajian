@@ -5,11 +5,11 @@ description: TypeScript + React 19 + PixiJS 8 + Zustand + Tailwind CSS v4 专项
 
 # TypeScript + React 19 + PixiJS 8 + Zustand 高性能架构指南
 
-针对采用 **逻辑引擎层 (Pure TS) + 渲染层 (PixiJS 8) + 外围 UI 层 (React 19 + Zustand + Tailwind v4)** 架构的项目（如 `d:\gameproject`），严格遵循以下最佳实践：
+针对采用 **逻辑引擎层 (Pure TS) + 渲染层 (PixiJS 8) + 外围 UI 层 (React 19 + Zustand + Tailwind v4)** 架构的 Web 游戏与互动前端项目，严格遵循以下最佳实践：
 
 ## 1. 逻辑、渲染与 UI 三层边界解耦
 - **确定性仿真引擎 (Pure Engine)**：
-  - 保持纯 TypeScript 实现，零 DOM / React / PixiJS 依赖，以便在 Node.js 环境（如数值平衡模拟脚本 `sim_balance.mjs` 或 Vitest）中高速无头运行。
+  - 保持纯 TypeScript 实现，零 DOM / React / PixiJS 依赖，以便在 Node.js 环境（如无头模拟脚本或 Vitest）中高速运行。
   - 所有随机性与时间步进必须通过注入的 PRNG 和固定步长逻辑时钟驱动，严禁直接调用 `Math.random()` 或 `Date.now()`。
 - **高频 Canvas 渲染层 (PixiJS 8)**：
   - 使用 PixiJS v8 最新异步初始化与渲染管线 API（`await app.init(...)`）。

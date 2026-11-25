@@ -1,11 +1,11 @@
 {
   "name": "agile-harness-flow",
   "displayName": "Agile Harness Flow",
-  "version": "1.1.0",
-  "description": "跨项目通用的 Antigravity 极速省上下文研发插件：提供轻主控调度技能、01 开发 / 02 独立红队 QA / 03 外科修复三角色子智能体，以及零配置新项目一键初始化 Engineering Harness（Lite/Full 两档）技能。",
+  "version": "1.2.0",
+  "description": "跨项目通用的 Antigravity 极速省上下文研发插件：提供轻主控调度技能、00 项目设计师 / 01 开发 / 02 独立红队 QA / 03 外科修复四角色子智能体，以及零配置新项目一键初始化 Engineering Harness（Lite/Full 两档）技能。",
   "suggestedPrompts": [
-    "按 agile-orchestrator 主控角色流推进下一个任务，先给我看确认卡选模型",
-    "用 harness-init 为当前新项目一键初始化 Engineering Harness 文档",
-    "派发 role-qa 对本次改动执行独立红队验收，严禁修改业务源码"
+    "派发 role-designer 梳理这份需求/试用反馈，输出规格与 AI 波次排期",
+    "按 agile-orchestrator 主控四角色流推进下一个任务，先给我看确认卡选模型",
+    "用 harness-init 为当前新项目一键初始化 Engineering Harness 文档"
   ]
 }

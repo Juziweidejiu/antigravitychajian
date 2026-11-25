@@ -25,8 +25,8 @@ description: 源自 obra/superpowers 的严格测试驱动开发 (TDD) 技能。
 - 每做一步重构，立即重跑测试，确保始终保持全绿状态。
 
 ## 适用场景与工具映射
-- **前端 / 游戏引擎 (`d:\gameproject` 等)**：
-  - 纯逻辑与确定性仿真层：使用 `vitest run` 进行毫秒级快速单测循环。
+- **TypeScript / Web / 游戏引擎项目**：
+  - 纯逻辑与确定性仿真层：使用 `vitest run` 或 `jest` 进行毫秒级快速单测循环。
   - 界面与跨层交互：使用 `playwright test` 验证真实浏览器渲染与交互。
-- **Python 项目 (`f:\workBench\dafeiyu` / `qq-ai-bot`)**：
-  - 将 UI（如 PySide6 窗口）与数据预处理/业务逻辑解耦，对纯函数与配置解析逻辑编写独立的单元测试脚本验证。
+- **Python 项目（桌面端 / 服务端 / 自动化脚本）**：
+  - 将 UI（如 PySide6 窗口）与数据预处理/业务逻辑解耦，使用 `pytest` 或 `unittest` 对纯函数与配置解析逻辑编写独立的单元测试验证。

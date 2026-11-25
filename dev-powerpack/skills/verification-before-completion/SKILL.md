@@ -11,7 +11,7 @@ description: 源自 obra/superpowers 的交付前证据化验收技能。在准�
 
 1. **识别项目的权威验证命令**：
    - 检查项目根目录的 `package.json`、`Makefile`、`pyproject.toml` 或启动脚本。
-   - 例如在包含完整门禁的前端/游戏项目中，检查 `npm run verify:fast` 或 `npm run verify`（包含 `tsc`、`oxlint`、架构门禁、命名门禁、Vitest 与 Playwright）。
+   - 例如在前端 / TypeScript 项目中，检查 `typecheck`（`tsc --noEmit`）、Lint、单元测试（`vitest` / `jest`）或端到端测试（`playwright test`）。
    - 在 Python / Docker 项目中，检查语法编译（`python -m py_compile`）、单元测试或容器健康状态（`docker compose ps` / `docker logs`）。
 
 2. **执行最新一轮完整检查**：
