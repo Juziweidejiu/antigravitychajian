@@ -1,0 +1,11 @@
+{
+  "name": "dev-powerpack",
+  "displayName": "Dev Powerpack",
+  "version": "1.0.0",
+  "description": "免登录本地开发提效套件：整合 Karpathy 编程行为准则、Superpowers (TDD 与系统化 Debug)、技术栈专项技能（TypeScript/React 19/PixiJS、Python/PySide6/Docker）及《问剑三岔口》项目专属守卫与视觉验收技能。",
+  "suggestedPrompts": [
+    "使用 systematic-debugging 排查并定位当前 Bug 的根因",
+    "遵循 test-driven-development 编写新功能与单元测试",
+    "对《问剑三岔口》改动执行架构门禁检查与 Playwright 视觉验收"
+  ]
+}
