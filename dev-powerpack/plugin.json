@@ -1,11 +1,12 @@
 {
   "name": "dev-powerpack",
   "displayName": "Dev Powerpack",
-  "version": "1.0.0",
-  "description": "免登录本地开发提效套件：整合 Karpathy 编程行为准则、Superpowers (TDD、系统化 Debug 与交付前证据验收) 及通用技术栈专项技能（TypeScript/React 19/PixiJS 8、Python/PySide6/Docker）。",
+  "version": "1.1.0",
+  "description": "免登录本地开发提效套件：整合 Karpathy 编程行为准则、Superpowers (TDD、系统化 Debug 与交付前证据验收)、本地 Gemini 网页端零额度桥接助手 (gemini-web-assistant) 及通用技术栈专项技能（TypeScript/React 19/PixiJS 8、Python/PySide6/Docker）。",
   "suggestedPrompts": [
     "使用 systematic-debugging 排查并定位当前 Bug 的根因",
     "遵循 test-driven-development 编写新功能与单元测试",
+    "使用 gemini-web-assistant 调用本地 Gemini 网页端零额度查资料、获取第二意见或离线生图",
     "按 karpathy-coding-discipline 与 verification-before-completion 审计本次改动并完成交付验收"
   ]
 }
